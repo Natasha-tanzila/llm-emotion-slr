@@ -31,27 +31,47 @@ The review protocol is registered on OSF: https://doi.org/10.17605/OSF.IO/736NS
 
 ---
 
-## 📂 Repository Contents
-### `Prisma checklist 2020/`
-- **Prisma checklist 2020.doc**: updated PRISMA checklist to guide the SLR reader.
+## Repository structure
 
-### `data/section 2`
-- **Data_extraction.xlsx**: extraction records for all 88 included studies
-  (study details, models, datasets, emotion labels and taxonomy codes, performance
-  metrics, stated challenges, quality appraisal)
+```
+llm-emotion-slr/
+├── README.md
+├── LICENSE
+├── LLM_EMOTION_SLR.png
+├── data/
+│   └── Data_extraction.xlsx
+├── results/
+│   └── section-2/
+│       ├── readme.md
+│       └── Row_level_perfromance_data.docx
+├── appendix/
+│   ├── Quality Appraisal_with_sensitivity analysis.xlsx
+│   └── search strategy/
+│       └── Search_string_with_database_filters.docx
+├── prisma checklist/
+│   └── PRISMA_2020_checklist.docx
+└── scripts/
+    ├── readme.md
+    ├── Code-1
+    ├── Code-2
+    ├── Code-3
+    ├── Code-4
+    ├── Code-5
+    ├── Code-6
+    └── demo.gif
+```
 
-### `results/`
-- **bert_family_share_rows.csv**: the 133 study–dataset–metric rows behind the
-  BERT-family share and the Δ synthesis (Sect. 4.3.2)
+## Contents
 
-### `appendix/`
-- search strings and source-specific search fields (Sect. 3.3, Appendix Table 11)
-- quality appraisal scores for all 88 studies (Sect. 3.6, Appendix Table 12)
-
-### `scripts/`
-Python scripts used to compute the average text lengths in Table 2
-(see `scripts/README.md`).
-
+| Folder | File | What it holds | In the paper |
+|---|---|---|---|
+| `data/` | `Data_extraction.xlsx` | Extraction records for the 88 included studies. Sheets: Studies, Datasets, Models, Performance, Challenges, Quality | Sect. 3.7; Tables 6, 9 and 13 |
+| `results/section-2/` | `Row_level_perfromance_data.docx` | The 133 study–dataset–metric rows, grouped by text length | Sect. 4.3.2 |
+| `appendix/` | `Quality Appraisal_with_sensitivity analysis.xlsx` | Criterion scores for all 88 studies, and a sensitivity analysis of the quality levels | Sect. 3.6 and 4.2; Appendix Table 12 |
+| `appendix/search strategy/` | `Search_string_with_database_filters.docx` | The query run in each source, with search fields, filters, record counts and search dates | Sect. 3.3; Appendix Table 11 |
+| `prisma checklist/` | `PRISMA_2020_checklist.docx` | Completed PRISMA 2020 checklist | Sect. 3 |
+| `scripts/` | `Code-1` to `Code-5` | Python scripts that compute average text lengths | Table 2 |
+| `scripts/` | `Code-6` | Colab notebook that computes average text lengths for three more datasets | Table 2 |
 ---
 
 ## 🔁 Reproducibility Notes
