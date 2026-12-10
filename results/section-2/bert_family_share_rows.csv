@@ -1,0 +1,134 @@
+﻿Row,Paper ID,Reference no. in the review,Dataset,Metric,Leading system (score),Family of leading system,Eligible for BERT-family share,BERT-family led,Reason not eligible,Note
+1,5,3,ISEAR,Macro-F1,RoBERTa (0.743),BERT-family,Yes,Yes,,
+2,6,4,ISEAR,Macro-F1,Ensemble of RoBERTa and XLNet (0.75),BERT-family hybrid,Yes,Yes,,Ensemble averages RoBERTa and XLNet; BERT also compared
+3,53,40,ISEAR,Macro-F1,Mistral 7B fine-tuned (0.76),Generative LLM,Yes,No,,
+4,92,57,ISEAR,Macro-F1,EmoBERTa (0.92),BERT-family,Yes,Yes,,
+5,126,75,ISEAR,Macro-F1,"RoBERTa (0.83, original text)",BERT-family,Yes,Yes,,
+6,168,97,ISEAR,Macro-F1,GPT-4 zero-shot (0.739),Generative LLM,Yes,No,,
+7,145,84,Twitter Emotion Corpus,Macro-F1,HGNN_min (0.443),BERT-family hybrid,Yes,Yes,,Built on fine-tuned DistilRoBERTa and RoBERTa-large
+8,126,75,CARER,Macro-F1,BERT / DistilBERT (0.96),BERT-family,Yes,Yes,,
+9,126,75,SemEval 2016,Macro-F1,"RoBERTa (0.66, original text)",BERT-family,Yes,Yes,,
+10,168,97,SemEval 2017,Macro-F1,BERT (0.548),BERT-family,Yes,Yes,,
+11,126,75,SemEval 2018,Macro-F1,BERT (0.84),BERT-family,Yes,Yes,,
+12,10,5,SemEval 2018 task 3,Macro-F1,LMTweets+CNN (0.885),BERT-family hybrid,Yes,Yes,,
+13,84,53,EmoContext 2019,Macro-F1,HRLCE (0.77),Hierarchical LSTM,Yes,No,,
+14,177,103,EmoContext 2019 (SemEval-2019 Task 3),Macro-F1,BERT+CFEBLS (0.732),BERT-family hybrid,Yes,Yes,,
+15,121,71,Covid-19 Tweets,Macro-F1,XLNet (0.6679),XLNet,Yes,No,,
+16,10,5,Riloff,Macro-F1,LMTweets+CNN (0.929),BERT-family hybrid,Yes,Yes,,
+17,126,75,6H-2023,Macro-F1,RoBERTa (0.75),BERT-family,Yes,Yes,,
+18,145,84,GoEmotions,Macro-F1,HGNN_min (0.738),BERT-family hybrid,Yes,Yes,,Built on fine-tuned DistilRoBERTa and RoBERTa-large
+19,124,73,GoEmotions,Macro-F1,SOTA BERT (0.4968),BERT-family,Yes,Yes,,
+20,126,75,GoEmotions,Macro-F1,"RoBERTa (0.86, original text)",BERT-family,Yes,Yes,,
+21,158,92,GoEmotions,Macro-F1,BERT (0.4704),BERT-family,Yes,Yes,,
+22,168,97,GoEmotions,Macro-F1,BERT (0.521),BERT-family,Yes,Yes,,
+23,196,114,GoEmotions,Macro-F1,BERT with ASL (0.54),BERT-family,Yes,Yes,,
+24,210,128,GoEmotions,Macro-F1,RoBERTa (0.421),BERT-family,Yes,Yes,,
+25,10,5,SARC,Macro-F1,RoBERTa and ELECTRA tied (0.82),BERT-family (tie),Yes,Yes,,tie between RoBERTa and ELECTRA
+26,145,84,Friends Dataset,Macro-F1,DistilRoBERTa-v2 baseline (0.867),BERT-family,Yes,Yes,,
+27,181,104,MELD,Macro-F1,RoBERTa Large (0.5048),BERT-family,Yes,Yes,,
+28,75,46,IEMOCAP,Macro-F1,XLNet-BiGRU-Att (0.8923),XLNet hybrid,Yes,No,,
+29,126,75,AffectiveText,Macro-F1,"RoBERTa (0.80, original text)",BERT-family,Yes,Yes,,
+30,153,87,PoliGuilt,Macro-F1,RoBERTa-base (0.7358),BERT-family,Yes,Yes,,
+31,192,111,DepressionEmo,Macro-F1,BART (0.76),BART,Yes,No,,
+32,217,108,ISEAR,Accuracy / F1,"SRL-BERT (83.33%, F1 0.835)",BERT-family hybrid,Yes,Yes,,
+33,256,149,ISEAR,Accuracy,BFTE + LSTM (0.7951),BERT-family hybrid,Yes,Yes,,On F1 the BERT-based Dual-channel model leads (0.81 against 0.77)
+34,191,110,Humor Recognition Dataset,Humour recognition,GPT-4o,Generative LLM,No,,No BERT-family model in the comparison,
+35,116,118,Comic Dataset (MCED),Accuracy,RoBERTa-based text model,BERT-family,No,,Single model reported; no comparison between text models,
+36,63,41,ISEAR,Weighted-F1,Emotion AWARE,BERT-family hybrid (built on fine-tuned DistilBERT),Yes,Yes,,
+37,217,108,"CrowdFlower, TEC, Tales",Accuracy / F1,"Multi-task learning baseline (CrowdFlower, Tales); SRL-BERT on TEC accuracy",BERT-family (both are BERT-based),Yes,Yes,,Multi-task baseline is BERT-based (Plaza-del-Arco et al.)
+38,136,80,DENS,Micro-F1,Fine-tuned BERT,BERT-family,Yes,Yes,,
+39,77,47,Stimulus,Micro-F1,DeepEmotex-BERT,BERT-family,Yes,Yes,,
+40,161,93,DailyDialog,Accuracy,Fine-tuned BERT,BERT-family,Yes,Yes,,
+41,239,109,RSDD,Recall,WSW and GPT-4,Generative LLM,No,,No BERT-family model in the comparison,
+42,96,59,IEMOCAP,Weighted-F1,BERT-based text encoder,BERT-family,No,,Single model reported; no comparison between text models,
+43,104,66,IEMOCAP,W-Acc / UW-Acc,BERT-based text model,BERT-family,No,,Single model reported; no comparison between text models,
+44,219,138,CMU-MOSEI,Weighted-F1,BERT-based text model,BERT-family,No,,Single model reported; no comparison between text models,Text-only BERT reported on CMU-MOSI only
+45,15,7,Emotions Dataset for NLP,Weighted-F1,Emotion-Aware RoBERTa,BERT-family hybrid,Yes,Yes,,
+46,35,23,Emotion (Kaggle),Precision,BERT (0.8528),BERT-family,Yes,Yes,,DeBERTa 0.8497
+47,161,93,Emotion (Kaggle),Accuracy,Fine-tuned BERT,BERT-family,Yes,Yes,,
+48,231,141,MELD,Micro-F1,CEPA (BERT + LSTM),BERT-family hybrid,Yes,Yes,,
+49,256,149,MELD,Accuracy / F1,"BFTE + CNN (0.6439, F1 0.63)",BERT-family hybrid,Yes,Yes,,"Compared with HiTrans, DialogueGCN, MTL, QIN"
+50,46,31,Not named (13-emotion dataset),Accuracy / F1,Fine-tuned BERT,BERT-family,No,,Single model reported; no comparison between text models,
+51,219,138,IEMOCAP,Weighted-F1,BERT-based text model,BERT-family,No,,Single model reported; no comparison between text models,Text-only BERT reported on CMU-MOSI only
+52,95,58,Emotion-Cause-in-Friends,F1,Enhanced GMEC (BART + GPT-3.5 knowledge) (0.5932),BART + generative LLM,Yes,No,,"F1 for emotion-cause pair extraction, real-time setting; GMEC (BART) 0.5912, MECPE-2steps (BERT) 0.5451"
+53,231,141,IEMOCAP,F1,CEPA (BERT + LSTM),BERT-family hybrid,Yes,Yes,,
+54,254,79,"MER-MULTI, CH-SIMS, CMU-MOSI, MVSA",Accuracy,GPT-4,Generative LLM,No,,No BERT-family model in the comparison,
+55,219,138,MELD,Weighted-F1,BERT-based text model,BERT-family,No,,Single model reported; no comparison between text models,Text-only BERT reported on CMU-MOSI only
+56,51,36,IEMOCAP,Weighted-F1,RoBERTa-large with LLM-guided pretraining,BERT-family,Yes,Yes,,
+57,51,36,MELD,Weighted-F1,RoBERTa-based text model,BERT-family,Yes,Yes,,
+58,96,59,MELD,Weighted-F1,BERT-based text encoder,BERT-family,No,,Single model reported; no comparison between text models,
+59,41,26,Friends Dataset,F1,BERT-large-uncased,BERT-family,Yes,Yes,,
+60,25,11,Compassion Detection,Micro-F1,DeepMoji + AutoML,Non-transformer,Yes,No,,
+61,31,16,BAUM-1,Accuracy,DeBERTa-v3-large,BERT-family,Yes,Yes,,
+62,32,17,BAUM-1 and SAVEE,Accuracy,RoBERTa (85.45%),BERT-family,Yes,Yes,,"BERT 85.28%, DeBERTa 84.97%"
+63,63,41,GoEmotions,F1 (per emotion),Emotion AWARE,BERT-family hybrid (built on fine-tuned DistilBERT),Yes,Yes,,Per-emotion F1 only; Emotion AWARE highest on all four emotions
+64,218,137,GoEmotions,Manual validation accuracy,None (no comparison),Not applicable,No,,Single model reported; no comparison between text models,
+65,70,113,GoEmotions,Accuracy,MiniLM (0.5922),MiniLM,Yes,No,,BERT-Base 0.5716 compared
+66,81,50,GoEmotions,BC / JS / R2,Gemini-1.5 few-shot prompting,Generative LLM,No,,No BERT-family model in the comparison,
+67,167,96,data.world (Detecting Emotions in Text),Accuracy / F1,Fine-tuned BERT,BERT-family,Yes,Yes,,
+68,77,47,EmoInt-2017,Micro-F1,DeepEmotex-BERT,BERT-family,Yes,Yes,,
+69,175,102,EmoInt-2017,Accuracy / Pearson r,HMT-BB (BERT-BiLSTM),BERT-family hybrid,Yes,Yes,,
+70,202,125,SemEval-2016,Accuracy,ChatGPT + LSTM/GRU/CNN,Generative LLM + RNN/CNN,No,,No BERT-family model in the comparison,
+71,63,41,SemEval 2018 Task 1,F1 (per emotion),Emotion AWARE,BERT-family hybrid (built on fine-tuned DistilBERT),Yes,Yes,,Per-emotion F1 only; Emotion AWARE highest on all four emotions
+72,63,41,SemEval 2007,Weighted-F1,Emotion AWARE,BERT-family hybrid (built on fine-tuned DistilBERT),Yes,Yes,,
+73,70,113,GoEmotions,F1,DeBERTa (0.5776),BERT-family,Yes,Yes,,
+74,89,55,Twitter Emotions Dataset,Weighted-F1,BERT-base (teacher),BERT-family,Yes,Yes,,
+75,157,91,Twitter Dataset,Accuracy / F1,Fine-tuned BERT,BERT-family,Yes,Yes,,
+76,102,64,CAPEMO/BAPEMO,Accuracy / F1,CP Net with BERT embeddings,BERT-family hybrid,Yes,Yes,,
+77,63,41,Fairy Tales,Weighted-F1,CNMF (0.745),Non-neural (matrix factorisation),Yes,No,,"Emotion AWARE 0.728, fine-tuned DistilBERT 0.664"
+78,197,116,CPT-II,F1 / Accuracy,nBERT,BERT-family,Yes,Yes,,
+79,N01,122,DepressionEmo,Macro-F1,DeBERTa-BiLSTM (0.8),BERT-containing hybrid / ensemble / emotion-specialised,Yes,Yes,,
+80,N01,122,DepressionEmo,Micro-F1,DeBERTa-BiLSTM (0.83),BERT-containing hybrid / ensemble / emotion-specialised,Yes,Yes,,
+81,N02,61,GoEmotions,Macro-F1,BERT (0.4894),BERT-family,Yes,Yes,,
+82,N02,61,GoEmotions,Accuracy,BERT (0.6279),BERT-family,Yes,Yes,,
+83,N03,25,MELD,Weighted-F1,ScERC (0.654),BERT-containing hybrid / ensemble / emotion-specialised,Yes,Yes,,ScERC is built on RoBERTa and BERT encoders; RoBERTa baseline compared
+84,N03,25,MELD,Accuracy,ScERC (0.655),BERT-containing hybrid / ensemble / emotion-specialised,Yes,Yes,,ScERC is built on RoBERTa and BERT encoders; RoBERTa baseline compared
+85,N03,25,IEMOCAP,Weighted-F1,ScERC (0.668),BERT-containing hybrid / ensemble / emotion-specialised,Yes,Yes,,ScERC is built on RoBERTa and BERT encoders; RoBERTa baseline compared
+86,N03,25,DailyDialog,Micro-F1,ScERC (0.605),BERT-containing hybrid / ensemble / emotion-specialised,Yes,Yes,,ScERC is built on RoBERTa and BERT encoders; RoBERTa baseline compared
+87,N04,74,GoEmotions,Macro-F1,RoBERTa-LexEnhance (0.5518),BERT-containing hybrid / ensemble / emotion-specialised,Yes,Yes,,
+88,N04,74,CARER,Macro-F1,BERT (0.9),BERT-family,Yes,Yes,,
+89,N06,24,TweetEval-Emotion,Accuracy,RoBERTa (0.7607),BERT-family,Yes,Yes,,
+90,N06,24,TweetEval-Emotion,F1 (unspecified),RoBERTa (0.7569),BERT-family,Yes,Yes,,
+91,N07,1,MELD,Weighted-F1,PERC (0.7025),BERT-containing hybrid / ensemble / emotion-specialised,Yes,Yes,,"PERC is built on a fine-tuned RoBERTa encoder; leads LLM-based LaERC-S, InstructERC and BiosERC"
+92,N07,1,IEMOCAP,Weighted-F1,PERC (0.7314),BERT-containing hybrid / ensemble / emotion-specialised,Yes,Yes,,"PERC is built on a fine-tuned RoBERTa encoder; leads LLM-based LaERC-S, InstructERC and BiosERC"
+93,N07,1,EmoryNLP,Weighted-F1,PERC (0.4211),BERT-containing hybrid / ensemble / emotion-specialised,Yes,Yes,,"PERC is built on a fine-tuned RoBERTa encoder; leads LLM-based LaERC-S, InstructERC and BiosERC"
+94,N08,146,GoEmotions,Macro-F1,EEMD (Embedding) (0.5426),BERT-containing hybrid / ensemble / emotion-specialised,Yes,Yes,,EEMD uses a BERT-based encoder
+95,N08,146,GoEmotions,Micro-F1,EEMD (Embedding) (0.6118),BERT-containing hybrid / ensemble / emotion-specialised,Yes,Yes,,EEMD uses a BERT-based encoder
+96,N08,146,GoEmotions,Weighted-F1,EEMD (Embedding) (0.6012),BERT-containing hybrid / ensemble / emotion-specialised,Yes,Yes,,EEMD uses a BERT-based encoder
+97,N09,62,DepressionEmo,Macro-F1,Stacking-FFNN (0.8121),BERT-containing hybrid / ensemble / emotion-specialised,Yes,Yes,,Ensemble of BERT-family transformers
+98,N09,62,DepressionEmo,Micro-F1,Stacking-FFNN (0.8421),BERT-containing hybrid / ensemble / emotion-specialised,Yes,Yes,,Ensemble of BERT-family transformers
+99,N10,81,MELD,Weighted-F1,IMPERIAL(Qwen2)+LoRA (0.6732),Generative LLM,Yes,No,,"Compared with BERT-family baselines (CoMPM, COSMIC, or the GoEmotions BERT baseline)"
+100,N10,81,IEMOCAP,Weighted-F1,IMPERIAL(Llama3)+LoRA (0.6878),Generative LLM,Yes,No,,"Compared with BERT-family baselines (CoMPM, COSMIC, or the GoEmotions BERT baseline)"
+101,N10,81,GoEmotions,Macro-F1,IMPERIAL (0.3134),Generative LLM,Yes,No,,"Compared with BERT-family baselines (CoMPM, COSMIC, or the GoEmotions BERT baseline)"
+102,N10,81,MELD,Macro-F1,IMPERIAL (0.4327),Generative LLM,No,,No BERT-family model in the comparison,
+103,N10,81,IEMOCAP,Macro-F1,IMPERIAL (0.4938),Generative LLM,No,,No BERT-family model in the comparison,
+104,N11,28,GoEmotions,Macro-F1,BWS (0.3617),Generative LLM,No,,No BERT-family model in the comparison,
+105,N11,28,GoEmotions,Macro-F1,DeBERTa-v3 + human labels (0.4384),BERT-family,Yes,Yes,,All entries are DeBERTa-v3 trained on different label sources
+106,N12,76,IEMOCAP,Weighted-F1,PRC-Emo (Qwen2.5-7B) (0.7195),Generative LLM,Yes,No,,Compared with RoBERTa-based COSMIC and DAG-ERC (paper Table 2)
+107,N12,76,MELD,Weighted-F1,PRC-Emo (Qwen3-8B) (0.7044),Generative LLM,Yes,No,,Compared with RoBERTa-based COSMIC and DAG-ERC (paper Table 2)
+108,N13,143,IEMOCAP,Weighted-F1,InstructERC (0.7139); TraceERC (LLaMA-2-13B) 0.7132,Generative LLM,Yes,No,,"Compared with BERT-family baselines such as HiTrans, DAG-ERC and EACL (paper Table 4)"
+109,N13,143,EmoryNLP,Weighted-F1,TraceERC (LLaMA-2-7B) w/o EC (0.4144),Generative LLM,Yes,No,,"Compared with BERT-family baselines such as HiTrans, DAG-ERC and EACL (paper Table 4)"
+110,N13,143,MELD,Weighted-F1,TraceERC (LLaMA-2-13B) (0.6991),Generative LLM,Yes,No,,"Compared with BERT-family baselines such as HiTrans, DAG-ERC and EACL (paper Table 4)"
+111,N14,98,boltuix/emotions-dataset,Macro-F1,Gemini (0.363),Generative LLM,No,,No BERT-family model in the comparison,
+112,N14,98,boltuix/emotions-dataset,Weighted-F1,Gemini (0.394),Generative LLM,No,,No BERT-family model in the comparison,
+113,N14,98,boltuix/emotions-dataset,Accuracy,Gemini (0.399),Generative LLM,No,,No BERT-family model in the comparison,
+114,N15,32,Twitter Emotions,Macro-F1,MobileBERT (0.9496),BERT-family,Yes,Yes,,
+115,N15,32,Twitter Emotions,Weighted-F1,BERTweet + BiLSTM (0.969),BERT-family,Yes,Yes,,
+116,N15,32,Twitter Emotions,Accuracy,BERTweet (0.9684),BERT-family,Yes,Yes,,
+117,N16,27,DailyDialog,Weighted-F1,DeBERTa (0.885),BERT-family,Yes,Yes,,"Six models compared, including BanglishBERT and BanglaBERT"
+118,N16,27,DailyDialog,Accuracy,BanglishBERT (0.878),ELECTRA-based,Yes,No,,"Six models compared; DistilBERT 0.876, DeBERTa 0.874. BanglishBERT is built on ELECTRA"
+119,N16,27,EmpatheticDialogues,Weighted-F1,DeBERTa (0.371),BERT-family,Yes,Yes,,"Six models compared, including BanglishBERT and BanglaBERT"
+120,N16,27,EmpatheticDialogues,Accuracy,DeBERTa (0.376),BERT-family,Yes,Yes,,"Six models compared, including BanglishBERT and BanglaBERT"
+121,N17,2,GoEmotions,Macro-F1,RoBERTa (0.8251),BERT-family,Yes,Yes,,
+122,N17,2,GoEmotions,Accuracy,RoBERTa (0.8355),BERT-family,Yes,Yes,,
+123,N18,101,MELD,Macro-F1,BERT + SMOTE (0.43),BERT-family,Yes,Yes,,
+124,N18,101,MELD,Weighted-F1,BERT + SMOTE (0.63),BERT-family,Yes,Yes,,
+125,N18,101,MELD,Accuracy,BERT (0.66),BERT-family,Yes,Yes,,
+126,N19,48,DailyDialog,F1 (unspecified),GPT-5 (0.6634),Generative LLM,No,,No BERT-family model in the comparison,
+127,N19,48,DailyDialog,F1 (unspecified),GPT-5 (0.6243),Generative LLM,No,,No BERT-family model in the comparison,
+128,N20,14,MELD,F1 (unspecified),RoBERTa (0.522),BERT-family,Yes,Yes,,
+129,N20,14,ISEAR,F1 (unspecified),BERT (0.7095),BERT-family,Yes,Yes,,
+130,N20,14,GoEmotions,F1 (unspecified),BERT (0.6395),BERT-family,Yes,Yes,,
+131,N20,14,MELD,Accuracy,RoBERTa (0.5318),BERT-family,Yes,Yes,,
+132,N20,14,ISEAR,Accuracy,BERT (0.7042),BERT-family,Yes,Yes,,
+133,N20,14,GoEmotions,Accuracy,BERT (0.6368),BERT-family,Yes,Yes,,
