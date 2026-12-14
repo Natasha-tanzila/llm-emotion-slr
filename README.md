@@ -65,9 +65,9 @@ llm-emotion-slr/
 
 | Folder | File | What it holds | In the paper |
 |---|---|---|---|
-| `data/` | `Data_extraction.xlsx` | Extraction records for the 88 included studies. Sheets: Studies, Datasets, Models, Performance, Challenges, Quality | Sect. 3.7; Tables 6, 9 and 13 |
-| `results/section-2/` | `Row_level_perfromance_data.docx` | The 133 study–dataset–metric rows, grouped by text length | Sect. 4.3.2 |
-| `appendix/` | `Quality Appraisal_with_sensitivity analysis.xlsx` | Criterion scores for all 88 studies, and a sensitivity analysis of the quality levels | Sect. 3.6 and 4.2; Appendix Table 12 |
+| `data/` | `Data_extraction.xlsx` | Extraction records for the 85 included studies. Sheets: Studies, Datasets, Models, Performance, Challenges, Quality | Sect. 3.7; Tables 6, 9 and 13 |
+| `results/section-2/` | `Row_level_perfromance_data.docx` | The 131 study–dataset–metric rows, grouped by text length | Sect. 4.3.2 |
+| `appendix/` | `Quality Appraisal_with_sensitivity analysis.xlsx` | Criterion scores for all 85 studies, and a sensitivity analysis of the quality levels | Sect. 3.6 and 4.2; Appendix Table 12 |
 | `appendix/search strategy/` | `Search_string_with_database_filters.docx` | The query run in each source, with search fields, filters, record counts and search dates | Sect. 3.3; Appendix Table 11 |
 | `prisma checklist/` | `PRISMA_2020_checklist.docx` | Completed PRISMA 2020 checklist | Sect. 3 |
 | `scripts/` | `Code-1` to `Code-5` | Python scripts that compute average text lengths | Table 2 |
