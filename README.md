@@ -18,11 +18,11 @@ the paper.
 
 ## 📌 Scope of the Repository
 
-This repository supports a **systematic literature review (SLR)** of **88 studies** on
+This repository supports a **systematic literature review (SLR)** of **85 studies** on
 LLM-based emotion detection published between **2015–2026**, focusing on:
 
 - Emotion taxonomy coverage (Basic, Composite, Complex)
-- Dataset-centric analysis across **57 benchmark datasets**
+- Dataset-centric analysis across **55 benchmark datasets**
 - Length-wise performance behaviour of LLMs
 - Δ-based normalisation against same-study BERT-family baselines
 - Explicit extraction of technical and conceptual limitations
